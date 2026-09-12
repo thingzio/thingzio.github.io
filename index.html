@@ -7,16 +7,16 @@
           content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta name="description" content="Open source intelligence. DevPulse tracks project health across 30+ metrics with AI insights. DevTrace scores contributor trust across 25+ signals with AI risk narratives and a GitHub Action. DevRadar tracks container image vulnerabilities over time from SBOMs.">
-    <meta name="keywords" content="open source security, supply chain risk, developer analytics, contributor trust, software composition analysis, GitHub project health, OSPO tools, bus factor, NIST SSDF, contributor risk scoring, GitHub Action, AI insights, cross-VCS identity, OSSF Scorecard, EU CRA, container vulnerability scanning, SBOM monitoring, CVE tracking, Grype, Trivy">
+    <meta name="description" content="Open source intelligence. DevPulse tracks project health across 30+ metrics with AI insights. DevTrace scores contributor trust across 25+ signals with AI risk narratives and a GitHub Action. DevRadar tracks container image vulnerabilities over time from SBOMs. DevProof packages files into verifiable OCI artifacts.">
+    <meta name="keywords" content="open source security, supply chain risk, developer analytics, contributor trust, software composition analysis, GitHub project health, OSPO tools, bus factor, NIST SSDF, contributor risk scoring, GitHub Action, AI insights, cross-VCS identity, OSSF Scorecard, EU CRA, container vulnerability scanning, SBOM monitoring, CVE tracking, Grype, Trivy, artifact provenance, reproducible builds, OCI artifacts, in-toto, sigstore">
     <meta property="og:title" content="Thingz | Open Source Intelligence Platform">
-    <meta property="og:description" content="DevPulse tracks open source project health across 30+ metrics with AI insights. DevTrace scores contributor trust across 25+ signals with AI risk narratives, a GitHub Action, and cross-VCS identity verification. DevRadar tracks container image vulnerabilities over time from SBOMs.">
+    <meta property="og:description" content="DevPulse tracks open source project health across 30+ metrics with AI insights. DevTrace scores contributor trust across 25+ signals with AI risk narratives, a GitHub Action, and cross-VCS identity verification. DevRadar tracks container image vulnerabilities over time from SBOMs. DevProof packages files into verifiable OCI artifacts.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://thingz.io/">
     <meta property="og:image" content="https://thingz.io/img/logo-small.svg">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Thingz | Open Source Intelligence Platform">
-    <meta name="twitter:description" content="DevPulse tracks open source project health across 30+ metrics with AI insights. DevTrace scores contributor trust across 25+ signals with AI risk narratives and a GitHub Action. DevRadar tracks container image vulnerabilities over time from SBOMs.">
+    <meta name="twitter:description" content="DevPulse tracks open source project health across 30+ metrics with AI insights. DevTrace scores contributor trust across 25+ signals with AI risk narratives and a GitHub Action. DevRadar tracks container image vulnerabilities over time from SBOMs. DevProof packages files into verifiable OCI artifacts.">
     <meta name="twitter:image" content="https://thingz.io/img/logo-small.svg">
     <link rel="icon" href="img/logo-small.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
@@ -28,7 +28,8 @@
         "name": "Thingz",
         "url": "https://thingz.io",
         "logo": "https://thingz.io/img/logo-small.svg",
-        "description": "Open source intelligence for teams that ship on trust. DevPulse tracks project health. DevTrace scores contributor trust. DevRadar monitors container vulnerabilities."
+        "description": "Open source intelligence for teams that ship on trust. DevPulse tracks project health. DevTrace scores contributor trust. DevRadar monitors container vulnerabilities. DevProof makes artifacts verifiable.",
+        "sameAs": "https://github.com/thingzio"
     }
     </script>
     <script type="application/ld+json">
@@ -40,7 +41,9 @@
         "applicationCategory": "DeveloperApplication",
         "description": "Track open source project health across 30+ metrics in seven dashboards — Health, Activity, Velocity, Quality, Community, Events, and AI-generated Insights. Bus factor, contributor retention, review ratios, PR velocity, and time-to-first-response. Free to use.",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "operatingSystem": "Web"
+        "operatingSystem": "Web",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "codeRepository": "https://github.com/thingzio/devpulse"
     },
     {
         "@context": "https://schema.org",
@@ -50,7 +53,9 @@
         "applicationCategory": "DeveloperApplication",
         "description": "Score open source contributors across 25+ signals in five categories — identity, code provenance, engagement, community, and behavior — with AI-generated risk narratives, cross-VCS cryptographic identity verification, and a GitHub Action that brings trust checks into PR workflows. Mapped to NIST SSDF.",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "operatingSystem": "Web"
+        "operatingSystem": "Web",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "codeRepository": "https://github.com/thingzio/devtrace"
     },
     {
         "@context": "https://schema.org",
@@ -59,7 +64,20 @@
         "url": "https://devradar.thingz.io",
         "applicationCategory": "SecurityApplication",
         "description": "Track how the vulnerabilities in your container images change over time. Submit an SBOM once and DevRadar rescans it daily with Grype and Trivy, recording every CVE added, fixed, or re-rated as a timestamped event. Scans the SBOM instead of pulling the image, so it can track artifacts from private registries it could never access.",
-        "operatingSystem": "Web"
+        "operatingSystem": "Web",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "codeRepository": "https://github.com/thingzio/devradar"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "DevProof",
+        "url": "https://github.com/thingzio/devproof",
+        "applicationCategory": "DeveloperApplication",
+        "description": "Compose files from git repos and local paths into OCI artifacts named by a content digest that is byte-identical on every machine. Verification answers integrity, trust, and semantics separately. Signed provenance attaches as OCI referrers without changing the digest, and a failed policy writes nothing to disk. Go SDK with a CLI over it.",
+        "operatingSystem": "Linux, macOS",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "codeRepository": "https://github.com/thingzio/devproof"
     }]
     </script>
 </head>
@@ -70,73 +88,128 @@
     </header>
 
     <section class="platform-intro">
-        <p class="platform-intro-lede">Most teams evaluate open source dependencies by checking star counts, last commit dates, and license files. None of these answer the questions that actually matter: how many people are doing the work, who are they, and what happens if they stop?</p>
-        <p>Thingz is an open source intelligence platform that measures what package registries and repository dashboards leave out: project health, contributor trust, and container security.</p>
+        <p class="platform-intro-lede">Thingz is a collection of open source projects that help maintainers measure project health, contributor trust, and container security &mdash; and prove the provenance of what they ship.</p>
     </section>
 
     <main class="products">
         <div class="products-grid">
 
-            <a href="https://devpulse.thingz.io/" class="product-card">
-                <div class="product-header">
-                    <img src="img/devpulse.svg" alt="" class="product-icon">
-                    <h2 class="product-name">DevPulse</h2>
+            <article class="product-card">
+                <a href="https://devpulse.thingz.io/" class="product-link">
+                    <div class="product-header">
+                        <img src="img/devpulse.svg" alt="" class="product-icon">
+                        <h2 class="product-name">DevPulse</h2>
+                    </div>
+                    <span class="product-badge">Developer</span>
+                    <p class="product-desc">Tracks open source project health across 30+ metrics in a seven-tab dashboard &mdash; Health, Activity, Velocity, Quality, Community, Events, and AI-generated Insights. Bus factor, contributor retention, review ratios, PR velocity, time to first response, release cadence &mdash; quantitative signals that separate actively maintained projects from ones running on inertia. Sample repos seeded on first sign-in. Free to use.</p>
+                    <ul class="product-capabilities" aria-label="DevPulse capabilities">
+                        <li class="capability-chip">30+ Metrics</li>
+                        <li class="capability-chip">AI Insights</li>
+                        <li class="capability-chip">Bus Factor</li>
+                        <li class="capability-chip">Health Grading</li>
+                    </ul>
+                </a>
+                <div class="product-meta">
+                    <a href="https://devpulse.thingz.io/" class="product-url">devpulse.thingz.io</a>
+                    <div class="product-meta-source">
+                        <span class="product-license">Apache 2.0</span>
+                        <a href="https://github.com/thingzio/devpulse" class="product-repo" aria-label="DevPulse source on GitHub" title="DevPulse source on GitHub">
+                            <img src="img/github.svg" alt="" class="product-repo-icon">
+                        </a>
+                    </div>
                 </div>
-                <span class="product-badge">Developer</span>
-                <p class="product-desc">Tracks open source project health across 30+ metrics in a seven-tab dashboard &mdash; Health, Activity, Velocity, Quality, Community, Events, and AI-generated Insights. Bus factor, contributor retention, review ratios, PR velocity, time to first response, release cadence &mdash; quantitative signals that separate actively maintained projects from ones running on inertia. Sample repos seeded on first sign-in. Free to use.</p>
-                <ul class="product-capabilities" aria-label="DevPulse capabilities">
-                    <li class="capability-chip">30+ Metrics</li>
-                    <li class="capability-chip">AI Insights</li>
-                    <li class="capability-chip">Bus Factor</li>
-                    <li class="capability-chip">Health Grading</li>
-                </ul>
-            </a>
+            </article>
 
-            <a href="https://devtrace.thingz.io/" class="product-card">
-                <div class="product-header">
-                    <img src="img/devtrace.svg" alt="" class="product-icon">
-                    <h2 class="product-name">DevTrace</h2>
+            <article class="product-card">
+                <a href="https://devtrace.thingz.io/" class="product-link">
+                    <div class="product-header">
+                        <img src="img/devtrace.svg" alt="" class="product-icon">
+                        <h2 class="product-name">DevTrace</h2>
+                    </div>
+                    <span class="product-badge">Compliance</span>
+                    <p class="product-desc">Scores individual contributors across 25+ signals in five categories &mdash; identity, code provenance, engagement, community, and behavior &mdash; with AI-generated risk narratives that explain why a score is what it is. Brings trust checks into PR workflows via a GitHub Action and proves cross-platform identity through SSH-key matches on GitLab, Codeberg, and Sourcehut. Mapped to NIST SSDF for audit evidence.</p>
+                    <ul class="product-capabilities" aria-label="DevTrace capabilities">
+                        <li class="capability-chip">25+ Signals</li>
+                        <li class="capability-chip">AI Narratives</li>
+                        <li class="capability-chip">GitHub Action</li>
+                        <li class="capability-chip">Cross-VCS</li>
+                    </ul>
+                </a>
+                <div class="product-meta">
+                    <a href="https://devtrace.thingz.io/" class="product-url">devtrace.thingz.io</a>
+                    <div class="product-meta-source">
+                        <span class="product-license">Apache 2.0</span>
+                        <a href="https://github.com/thingzio/devtrace" class="product-repo" aria-label="DevTrace source on GitHub" title="DevTrace source on GitHub">
+                            <img src="img/github.svg" alt="" class="product-repo-icon">
+                        </a>
+                    </div>
                 </div>
-                <span class="product-badge">Compliance</span>
-                <p class="product-desc">Scores individual contributors across 25+ signals in five categories &mdash; identity, code provenance, engagement, community, and behavior &mdash; with AI-generated risk narratives that explain <em>why</em> a score is what it is. Brings trust checks into PR workflows via a GitHub Action and proves cross-platform identity through SSH-key matches on GitLab, Codeberg, and Sourcehut. Mapped to NIST SSDF for audit evidence.</p>
-                <ul class="product-capabilities" aria-label="DevTrace capabilities">
-                    <li class="capability-chip">25+ Signals</li>
-                    <li class="capability-chip">AI Narratives</li>
-                    <li class="capability-chip">GitHub Action</li>
-                    <li class="capability-chip">Cross-VCS</li>
-                </ul>
-            </a>
+            </article>
 
-            <a href="https://devradar.thingz.io/dashboard" class="product-card">
-                <div class="product-header">
-                    <img src="img/devradar.svg" alt="" class="product-icon">
-                    <h2 class="product-name">DevRadar</h2>
+            <article class="product-card">
+                <a href="https://devradar.thingz.io/dashboard" class="product-link">
+                    <div class="product-header">
+                        <img src="img/devradar.svg" alt="" class="product-icon">
+                        <h2 class="product-name">DevRadar</h2>
+                    </div>
+                    <span class="product-badge">Security</span>
+                    <p class="product-desc">Tracks how the vulnerabilities in your container images change over time. Submit an SBOM once and DevRadar re-scans it daily with standard open source scanners, recording every CVE that&rsquo;s added, fixed, or re-rated as a timestamped event &mdash; so you see not just what&rsquo;s wrong now, but what changed, when, and whether it&rsquo;s getting better or worse. Because it scans the SBOM and never pulls the image, it can track artifacts from private registries it could never access.</p>
+                    <ul class="product-capabilities" aria-label="DevRadar capabilities">
+                        <li class="capability-chip">SBOM-Based</li>
+                        <li class="capability-chip">Multi-Scanner</li>
+                        <li class="capability-chip">CVE Deltas</li>
+                        <li class="capability-chip">Private Registry</li>
+                    </ul>
+                </a>
+                <div class="product-meta">
+                    <a href="https://devradar.thingz.io/dashboard" class="product-url">devradar.thingz.io</a>
+                    <div class="product-meta-source">
+                        <span class="product-license">Apache 2.0</span>
+                        <a href="https://github.com/thingzio/devradar" class="product-repo" aria-label="DevRadar source on GitHub" title="DevRadar source on GitHub">
+                            <img src="img/github.svg" alt="" class="product-repo-icon">
+                        </a>
+                    </div>
                 </div>
-                <span class="product-badge">Security</span>
-                <p class="product-desc">Tracks how the vulnerabilities in your container images change over time. Submit an SBOM once and DevRadar re-scans it daily with standard open source scanners, recording every CVE that&rsquo;s added, fixed, or re-rated as a timestamped event &mdash; so you see not just what&rsquo;s wrong now, but what changed, when, and whether it&rsquo;s getting better or worse. Because it scans the SBOM and never pulls the image, it can track artifacts from private registries it could never access.</p>
-                <ul class="product-capabilities" aria-label="DevRadar capabilities">
-                    <li class="capability-chip">SBOM-Based</li>
-                    <li class="capability-chip">Multi-Scanner</li>
-                    <li class="capability-chip">CVE Deltas</li>
-                    <li class="capability-chip">Private Registry</li>
-                </ul>
-            </a>
+            </article>
+
+            <article class="product-card">
+                <a href="https://github.com/thingzio/devproof" class="product-link">
+                    <div class="product-header">
+                        <img src="img/devproof.svg" alt="" class="product-icon">
+                        <h2 class="product-name">DevProof</h2>
+                    </div>
+                    <span class="product-badge">Supply Chain</span>
+                    <p class="product-desc">Composes files from multiple sources &mdash; git repos, local paths &mdash; into OCI artifacts named by a content digest that is byte-identical on every machine, forever. Verification answers three questions separately &mdash; integrity, trust, and semantics &mdash; so a dimension you never asked about reports not-evaluated rather than a green check. Signed provenance attaches as OCI referrers without changing the digest, so signing an artifact never invalidates a reference to it. Expansion is staged and atomic: a failed policy writes nothing to disk.</p>
+                    <ul class="product-capabilities" aria-label="DevProof capabilities">
+                        <li class="capability-chip">Byte-Identical</li>
+                        <li class="capability-chip">OCI Referrers</li>
+                        <li class="capability-chip">Policy Gated</li>
+                        <li class="capability-chip">Go SDK</li>
+                    </ul>
+                </a>
+                <div class="product-meta">
+                    <div class="product-meta-source">
+                        <span class="product-license">Apache 2.0</span>
+                        <a href="https://github.com/thingzio/devproof" class="product-repo" aria-label="DevProof source on GitHub" title="DevProof source on GitHub">
+                            <img src="img/github.svg" alt="" class="product-repo-icon">
+                        </a>
+                    </div>
+                </div>
+            </article>
 
         </div>
     </main>
 
     <section class="platform-outro">
-        <p>All three services are <strong>reference implementations</strong> &mdash; free to use, operated on a best-effort basis, with no plans, no pricing, and no SLA. The source is being published under the Apache License 2.0.</p>
-    </section>
-
-    <section class="platform-cta">
-        <p>Designed for OSPO leads, security teams, and engineering organizations that treat open source consumption as a supply chain problem &mdash; not a convenience assumption.</p>
+        <p>The three services are <strong>reference implementations</strong> &mdash; free to use, operated on a best-effort basis, with no plans, no pricing, and no SLA. DevProof is a CLI and Go SDK you run yourself. All four are published under the Apache License 2.0.</p>
     </section>
 
     <footer>
         <span>&copy; 2026 thingz.io</span>
         <span class="footer-sep">&middot;</span>
         <a href="/blog/">Blog</a>
+        <span class="footer-sep">&middot;</span>
+        <a href="https://github.com/thingzio">GitHub</a>
         <span class="footer-sep">&middot;</span>
         <a href=".well-known/security.txt">Security</a>
     </footer>
