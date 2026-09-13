@@ -100,8 +100,11 @@
                         <img src="img/devpulse.svg" alt="" class="product-icon">
                         <h2 class="product-name">DevPulse</h2>
                     </div>
-                    <span class="product-badge">Developer</span>
-                    <p class="product-desc">Tracks open source project health across 30+ metrics in a seven-tab dashboard &mdash; Health, Activity, Velocity, Quality, Community, Events, and AI-generated Insights. Bus factor, contributor retention, review ratios, PR velocity, time to first response, release cadence &mdash; quantitative signals that separate actively maintained projects from ones running on inertia. Sample repos seeded on first sign-in. Free to use.</p>
+                    <div class="product-badges">
+                        <span class="product-badge">Developer</span>
+                        <span class="product-status" title="Free to use, operated on a best-effort basis, with no plans, no pricing, and no SLA">Live Demo</span>
+                    </div>
+                    <p class="product-desc">Tracks open source project health across 30+ metrics &mdash; bus factor, contributor retention, PR velocity, review ratios, release cadence. Quantitative signals that separate actively maintained projects from ones running on inertia.</p>
                     <ul class="product-capabilities" aria-label="DevPulse capabilities">
                         <li class="capability-chip">30+ Metrics</li>
                         <li class="capability-chip">AI Insights</li>
@@ -126,8 +129,11 @@
                         <img src="img/devtrace.svg" alt="" class="product-icon">
                         <h2 class="product-name">DevTrace</h2>
                     </div>
-                    <span class="product-badge">Compliance</span>
-                    <p class="product-desc">Scores individual contributors across 25+ signals in five categories &mdash; identity, code provenance, engagement, community, and behavior &mdash; with AI-generated risk narratives that explain why a score is what it is. Brings trust checks into PR workflows via a GitHub Action and proves cross-platform identity through SSH-key matches on GitLab, Codeberg, and Sourcehut. Mapped to NIST SSDF for audit evidence.</p>
+                    <div class="product-badges">
+                        <span class="product-badge">Compliance</span>
+                        <span class="product-status" title="Free to use, operated on a best-effort basis, with no plans, no pricing, and no SLA">Live Demo</span>
+                    </div>
+                    <p class="product-desc">Scores contributors across 25+ identity, provenance, engagement, and behavior signals &mdash; with actionable narrative behind every score. Cross-VCS identity proofs and a GitHub Action bring trust checks into PR workflows, mapped to NIST SSDF.</p>
                     <ul class="product-capabilities" aria-label="DevTrace capabilities">
                         <li class="capability-chip">25+ Signals</li>
                         <li class="capability-chip">AI Narratives</li>
@@ -152,13 +158,17 @@
                         <img src="img/devradar.svg" alt="" class="product-icon">
                         <h2 class="product-name">DevRadar</h2>
                     </div>
-                    <span class="product-badge">Security</span>
-                    <p class="product-desc">Tracks how the vulnerabilities in your container images change over time. Submit an SBOM once and DevRadar re-scans it daily with standard open source scanners, recording every CVE that&rsquo;s added, fixed, or re-rated as a timestamped event &mdash; so you see not just what&rsquo;s wrong now, but what changed, when, and whether it&rsquo;s getting better or worse. Because it scans the SBOM and never pulls the image, it can track artifacts from private registries it could never access.</p>
+                    <div class="product-badges">
+                        <span class="product-badge">Security</span>
+                        <span class="product-status" title="Free to use, operated on a best-effort basis, with no plans, no pricing, and no SLA">Live Demo</span>
+                    </div>
+                    <p class="product-desc">Tracks how container image vulnerabilities change over time. Submit a digest-pinned SBOM once &mdash; no registry credentials &mdash; and DevRadar re-scans daily with Grype and Trivy, building causal timelines of added, resolved, and newly fixable findings plus a work queue ranked by KEV, EPSS, and fix availability.</p>
                     <ul class="product-capabilities" aria-label="DevRadar capabilities">
                         <li class="capability-chip">SBOM-Based</li>
-                        <li class="capability-chip">Multi-Scanner</li>
-                        <li class="capability-chip">CVE Deltas</li>
-                        <li class="capability-chip">Private Registry</li>
+                        <li class="capability-chip">KEV + EPSS</li>
+                        <li class="capability-chip">CVE Timelines</li>
+                        <li class="capability-chip">OpenVEX</li>
+                        <li class="capability-chip">Private Images</li>
                     </ul>
                 </a>
                 <div class="product-meta">
@@ -178,8 +188,10 @@
                         <img src="img/devproof.svg" alt="" class="product-icon">
                         <h2 class="product-name">DevProof</h2>
                     </div>
-                    <span class="product-badge">Supply Chain</span>
-                    <p class="product-desc">Composes files from multiple sources &mdash; git repos, local paths &mdash; into OCI artifacts named by a content digest that is byte-identical on every machine, forever. Verification answers three questions separately &mdash; integrity, trust, and semantics &mdash; so a dimension you never asked about reports not-evaluated rather than a green check. Signed provenance attaches as OCI referrers without changing the digest, so signing an artifact never invalidates a reference to it. Expansion is staged and atomic: a failed policy writes nothing to disk.</p>
+                    <div class="product-badges">
+                        <span class="product-badge">Supply Chain</span>
+                    </div>
+                    <p class="product-desc">Composes files from git repos and local paths into OCI artifacts named by a content digest that is byte-identical on every machine. Verification answers integrity, trust, and semantics separately, so an unchecked dimension reports not-evaluated rather than a green check.</p>
                     <ul class="product-capabilities" aria-label="DevProof capabilities">
                         <li class="capability-chip">Byte-Identical</li>
                         <li class="capability-chip">OCI Referrers</li>
