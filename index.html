@@ -49,11 +49,10 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "DevTrace",
-        "url": "https://devtrace.thingz.io",
+        "url": "https://github.com/thingzio/devtrace",
         "applicationCategory": "DeveloperApplication",
         "description": "Score open source contributors across 25+ signals in five categories — identity, code provenance, engagement, community, and behavior — with AI-generated risk narratives, cross-VCS cryptographic identity verification, and a GitHub Action that brings trust checks into PR workflows. Mapped to NIST SSDF.",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "operatingSystem": "Web",
+        "operatingSystem": "Linux",
         "license": "https://www.apache.org/licenses/LICENSE-2.0",
         "codeRepository": "https://github.com/thingzio/devtrace"
     },
@@ -61,10 +60,10 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "DevRadar",
-        "url": "https://devradar.thingz.io",
+        "url": "https://github.com/thingzio/devradar",
         "applicationCategory": "SecurityApplication",
         "description": "Track how the vulnerabilities in your container images change over time. Submit an SBOM once and DevRadar rescans it daily with Grype and Trivy, recording every CVE added, fixed, or re-rated as a timestamped event. Scans the SBOM instead of pulling the image, so it can track artifacts from private registries it could never access.",
-        "operatingSystem": "Web",
+        "operatingSystem": "Linux",
         "license": "https://www.apache.org/licenses/LICENSE-2.0",
         "codeRepository": "https://github.com/thingzio/devradar"
     },
@@ -102,7 +101,6 @@
                     </div>
                     <div class="product-badges">
                         <span class="product-badge">Developer</span>
-                        <span class="product-status" title="Free to use, operated on a best-effort basis, with no plans, no pricing, and no SLA">Live Demo</span>
                     </div>
                     <p class="product-desc">Tracks open source project health across 30+ metrics &mdash; bus factor, contributor retention, PR velocity, review ratios, release cadence. Quantitative signals that separate actively maintained projects from ones running on inertia.</p>
                     <ul class="product-capabilities" aria-label="DevPulse capabilities">
@@ -124,14 +122,13 @@
             </article>
 
             <article class="product-card">
-                <a href="https://devtrace.thingz.io/" class="product-link">
+                <a href="https://github.com/thingzio/devtrace" class="product-link">
                     <div class="product-header">
                         <img src="img/devtrace.svg" alt="" class="product-icon">
                         <h2 class="product-name">DevTrace</h2>
                     </div>
                     <div class="product-badges">
                         <span class="product-badge">Compliance</span>
-                        <span class="product-status" title="Free to use, operated on a best-effort basis, with no plans, no pricing, and no SLA">Live Demo</span>
                     </div>
                     <p class="product-desc">Scores contributors across 25+ identity, provenance, engagement, and behavior signals &mdash; with actionable narrative behind every score. Cross-VCS identity proofs and a GitHub Action bring trust checks into PR workflows, mapped to NIST SSDF.</p>
                     <ul class="product-capabilities" aria-label="DevTrace capabilities">
@@ -142,7 +139,6 @@
                     </ul>
                 </a>
                 <div class="product-meta">
-                    <a href="https://devtrace.thingz.io/" class="product-url">devtrace.thingz.io</a>
                     <div class="product-meta-source">
                         <span class="product-license">Apache 2.0</span>
                         <a href="https://github.com/thingzio/devtrace" class="product-repo" aria-label="DevTrace source on GitHub" title="DevTrace source on GitHub">
@@ -153,14 +149,13 @@
             </article>
 
             <article class="product-card">
-                <a href="https://devradar.thingz.io/dashboard" class="product-link">
+                <a href="https://github.com/thingzio/devradar" class="product-link">
                     <div class="product-header">
                         <img src="img/devradar.svg" alt="" class="product-icon">
                         <h2 class="product-name">DevRadar</h2>
                     </div>
                     <div class="product-badges">
                         <span class="product-badge">Security</span>
-                        <span class="product-status" title="Free to use, operated on a best-effort basis, with no plans, no pricing, and no SLA">Live Demo</span>
                     </div>
                     <p class="product-desc">Tracks how container image vulnerabilities change over time. Submit a digest-pinned SBOM once &mdash; no registry credentials &mdash; and DevRadar re-scans daily with Grype and Trivy, building causal timelines of added, resolved, and newly fixable findings plus a work queue ranked by KEV, EPSS, and fix availability.</p>
                     <ul class="product-capabilities" aria-label="DevRadar capabilities">
@@ -172,7 +167,6 @@
                     </ul>
                 </a>
                 <div class="product-meta">
-                    <a href="https://devradar.thingz.io/dashboard" class="product-url">devradar.thingz.io</a>
                     <div class="product-meta-source">
                         <span class="product-license">Apache 2.0</span>
                         <a href="https://github.com/thingzio/devradar" class="product-repo" aria-label="DevRadar source on GitHub" title="DevRadar source on GitHub">
@@ -213,7 +207,7 @@
     </main>
 
     <section class="platform-outro">
-        <p>The three services are <strong>reference implementations</strong> &mdash; free to use, operated on a best-effort basis, with no plans, no pricing, and no SLA. DevProof is a CLI and Go SDK you run yourself. All four are published under the Apache License 2.0.</p>
+        <p>All four projects are open source under the Apache License 2.0 and built to run yourself. DevPulse, DevTrace, and DevRadar are <strong>reference implementations</strong> you can self-host; DevProof is a CLI and Go SDK. A hosted DevPulse instance remains available on a best-effort basis, with no SLA.</p>
     </section>
 
     <footer>
