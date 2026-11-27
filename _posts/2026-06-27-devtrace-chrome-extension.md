@@ -4,7 +4,7 @@ description: A new Chrome extension puts the DevTrace contributor trust score ne
 date: 2026-06-27
 ---
 
-The dashboard at [devtrace.thingz.io](https://devtrace.thingz.io) is where the
+The dashboard at [github.com/thingzio/devtrace](https://github.com/thingzio/devtrace) is where the
 full scorecard lives. The [GitHub Action](https://github.com/marketplace/actions/devtrace-pr-check)
 is where the score shows up automatically on a PR. Between those two surfaces
 there is a gap: the case where a reviewer is reading a GitHub page --- an issue
@@ -68,7 +68,7 @@ this person have."
 ## What the token adds (and when you would want it)
 
 The extension's options page accepts an optional DevTrace API token (a string
-prefixed with `dt_`, generated at [devtrace.thingz.io/settings](https://devtrace.thingz.io/settings)).
+prefixed with `dt_`, generated at [github.com/thingzio/devtrace](https://github.com/thingzio/devtrace)).
 When present, the extension attaches it to every score request, and the card
 expands accordingly.
 
@@ -180,7 +180,7 @@ strictly opt-in.
 The extension is the third surface for the same scoring engine, and the three
 surfaces are deliberately complementary.
 
-The [dashboard](https://devtrace.thingz.io) is the place to go when a reviewer
+The [dashboard](https://github.com/thingzio/devtrace) is the place to go when a reviewer
 wants the full picture: every category, every signal, the AI-sensing narrative,
 the cross-VCS identity check, the license footprint, the repo-context table.
 It is the deep-read surface.
@@ -210,7 +210,7 @@ Install it, open any GitHub page with a contributor link, click the gauge
 badge. No account, no token, no signup --- the basic score is there.
 
 If you want the per-category breakdown, repo context, and the AI-sensing
-fields, create a token at [devtrace.thingz.io/settings](https://devtrace.thingz.io/settings)
+fields, create a token at [github.com/thingzio/devtrace](https://github.com/thingzio/devtrace)
 and paste it into the extension's options page. The basic score keeps working
 either way.
 

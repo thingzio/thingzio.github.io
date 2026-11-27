@@ -13,7 +13,7 @@ Every tool in the open source security ecosystem --- SCA scanners, container sca
 SBOM generators --- detected the vulnerability after the fact. None of them evaluated
 the contributor before it happened.
 
-This is the problem [DevTrace](https://devtrace.thingz.io) tries to address. Not by
+This is the problem [DevTrace](https://github.com/thingzio/devtrace) tries to address. Not by
 claiming it would have prevented xz-utils (we honestly do not know), but by asking a
 different question: instead of scanning the package, what if you scored the person?
 
@@ -221,7 +221,7 @@ call for your organization, not something a tool can declare on your behalf. But
 having the data organized against the framework saves time when the auditors come
 around.
 
-Full methodology is documented at [devtrace.thingz.io/compliance](https://devtrace.thingz.io/compliance).
+Full methodology is documented at [github.com/thingzio/devtrace](https://github.com/thingzio/devtrace).
 
 ## What the score is not
 
@@ -242,7 +242,7 @@ complexity of human behavior --- but it is a starting point.
 ## Try it
 
 DevTrace is free to use. Score any public GitHub contributor at
-[devtrace.thingz.io](https://devtrace.thingz.io). If you want contributor scoring
+[github.com/thingzio/devtrace](https://github.com/thingzio/devtrace). If you want contributor scoring
 integrated into your PR workflow, there is a
 [GitHub Action](https://github.com/thingzio/devtrace-action) that runs on every pull
 request.

@@ -10,7 +10,7 @@ Bios are free-text. The "linked accounts" section on a profile is whatever the
 contributor typed in. None of these are proof of anything beyond what the contributor
 chose to claim.
 
-The same problem applies in reverse. When [DevTrace](https://devtrace.thingz.io) is
+The same problem applies in reverse. When [DevTrace](https://github.com/thingzio/devtrace) is
 asked whether a GitHub contributor also has a GitLab presence, name matching is a guess.
 Profile-link extraction is a declaration. Neither is verifiable in the cryptographic
 sense.
@@ -152,7 +152,7 @@ reading a PR can see "matched on three forges" alongside the rest of the trust s
 ## Try it
 
 DevTrace is free to score any public GitHub contributor at
-[devtrace.thingz.io](https://devtrace.thingz.io). The cross-VCS identity signal sits on
+[github.com/thingzio/devtrace](https://github.com/thingzio/devtrace). The cross-VCS identity signal sits on
 the Pro tier alongside the behavioral signals and synthetic-contributor flags --- but
 the rest of the scorecard, including the 25+ trust signals, AI risk narrative, and
 enrichment surface, is available on every authenticated plan.

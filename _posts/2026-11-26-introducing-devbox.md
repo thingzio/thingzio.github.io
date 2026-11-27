@@ -258,7 +258,7 @@ release notes show how to verify them. The source is at
 
 DevBox answers *what is waiting on me*. The other Thingz tools answer the
 questions that come right after. When the PR at the top of your queue is from
-someone you have never seen before, [DevTrace](https://devtrace.thingz.io)
+someone you have never seen before, [DevTrace](https://github.com/thingzio/devtrace)
 tells you who they are. When the queue keeps growing faster than you can work
 it, [DevPulse](https://devpulse.thingz.io) tells you how the project around you
 is holding up. Start with the queue. It is the one tab that replaces all the

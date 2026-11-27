@@ -47,7 +47,7 @@ is the texture of how a real developer interacts with the open source ecosystem 
 years --- the rhythm of activity across timezones, the messy inconsistency of real
 human attention, the fingerprints of being embedded in multiple unrelated communities.
 
-That is where [DevTrace](https://devtrace.thingz.io)'s AI sensing layer focuses.
+That is where [DevTrace](https://github.com/thingzio/devtrace)'s AI sensing layer focuses.
 
 ## Two tiers of detection
 
@@ -240,7 +240,7 @@ to close.
 ## Try it
 
 DevTrace is free to use. Score any public GitHub contributor at
-[devtrace.thingz.io](https://devtrace.thingz.io) --- the AI sensing layer runs
+[github.com/thingzio/devtrace](https://github.com/thingzio/devtrace) --- the AI sensing layer runs
 automatically as part of the trust score. Tier 1 metadata signals are available on
 the free tier. Tier 2 behavioral signals are available on higher plans. The
 [GitHub Action](https://github.com/thingzio/devtrace-action) integrates the same

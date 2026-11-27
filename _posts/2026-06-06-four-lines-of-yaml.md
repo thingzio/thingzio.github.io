@@ -11,7 +11,7 @@ nightly. By the time any of them flag a problem, the PR is closed, the change is
 
 The point of contributor trust scoring is to move the check earlier --- to the
 moment a reviewer first looks at a PR, when the decision to merge or to scrutinize
-is still open. The dashboard at [devtrace.thingz.io](https://devtrace.thingz.io)
+is still open. The dashboard at [github.com/thingzio/devtrace](https://github.com/thingzio/devtrace)
 does that for the case where a reviewer thinks to check. The
 [DevTrace GitHub Action](https://github.com/marketplace/actions/devtrace-pr-check)
 does it for the case where they would not have.
@@ -50,7 +50,7 @@ jobs:
 ```
 
 Get the `DEVTRACE_TOKEN` from the API tokens page at
-[devtrace.thingz.io/settings](https://devtrace.thingz.io/settings) --- it starts
+[github.com/thingzio/devtrace](https://github.com/thingzio/devtrace) --- it starts
 with a `dt_` prefix --- and add it as a repository secret. That is the install.
 
 The action is published on the GitHub Marketplace. It pins to a major version (`@v1`),
@@ -256,7 +256,7 @@ Install from the GitHub Marketplace at
 [github.com/marketplace/actions/devtrace-pr-check](https://github.com/marketplace/actions/devtrace-pr-check).
 Source at [github.com/thingzio/devtrace-action](https://github.com/thingzio/devtrace-action).
 The DevTrace API is free for public repository scoring at
-[devtrace.thingz.io](https://devtrace.thingz.io) --- create a token, add the
+[github.com/thingzio/devtrace](https://github.com/thingzio/devtrace) --- create a token, add the
 workflow file, push.
 
 If the reviewer reading the comment also wants context on the project the PR is
