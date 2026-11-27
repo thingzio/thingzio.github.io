@@ -7,16 +7,16 @@
           content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta name="description" content="Open source intelligence. DevPulse tracks project health across 30+ metrics with AI insights. DevTrace scores contributor trust across 25+ signals with AI risk narratives and a GitHub Action. DevRadar tracks container image vulnerabilities over time from SBOMs. DevProof packages files into verifiable OCI artifacts.">
-    <meta name="keywords" content="open source security, supply chain risk, developer analytics, contributor trust, software composition analysis, GitHub project health, OSPO tools, bus factor, NIST SSDF, contributor risk scoring, GitHub Action, AI insights, cross-VCS identity, OSSF Scorecard, EU CRA, container vulnerability scanning, SBOM monitoring, CVE tracking, Grype, Trivy, artifact provenance, reproducible builds, OCI artifacts, in-toto, sigstore">
+    <meta name="description" content="Open source intelligence. DevPulse tracks project health across 30+ metrics with AI insights. DevTrace scores contributor trust across 25+ signals with AI risk narratives and a GitHub Action. DevRadar tracks container image vulnerabilities over time from SBOMs. DevProof packages files into verifiable OCI artifacts. DevBox puts every pull request waiting on you, across all your repos, in one local queue.">
+    <meta name="keywords" content="open source security, supply chain risk, developer analytics, contributor trust, software composition analysis, GitHub project health, OSPO tools, bus factor, NIST SSDF, contributor risk scoring, GitHub Action, AI insights, cross-VCS identity, OSSF Scorecard, EU CRA, container vulnerability scanning, SBOM monitoring, CVE tracking, Grype, Trivy, artifact provenance, reproducible builds, OCI artifacts, in-toto, sigstore, pull request triage, maintainer tools, code review queue">
     <meta property="og:title" content="Thingz | Open Source Intelligence Platform">
-    <meta property="og:description" content="DevPulse tracks open source project health across 30+ metrics with AI insights. DevTrace scores contributor trust across 25+ signals with AI risk narratives, a GitHub Action, and cross-VCS identity verification. DevRadar tracks container image vulnerabilities over time from SBOMs. DevProof packages files into verifiable OCI artifacts.">
+    <meta property="og:description" content="DevPulse tracks open source project health across 30+ metrics with AI insights. DevTrace scores contributor trust across 25+ signals with AI risk narratives, a GitHub Action, and cross-VCS identity verification. DevRadar tracks container image vulnerabilities over time from SBOMs. DevProof packages files into verifiable OCI artifacts. DevBox puts every pull request waiting on you, across all your repos, in one local queue.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://thingz.io/">
     <meta property="og:image" content="https://thingz.io/img/logo-small.svg">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Thingz | Open Source Intelligence Platform">
-    <meta name="twitter:description" content="DevPulse tracks open source project health across 30+ metrics with AI insights. DevTrace scores contributor trust across 25+ signals with AI risk narratives and a GitHub Action. DevRadar tracks container image vulnerabilities over time from SBOMs. DevProof packages files into verifiable OCI artifacts.">
+    <meta name="twitter:description" content="DevPulse tracks open source project health across 30+ metrics with AI insights. DevTrace scores contributor trust across 25+ signals with AI risk narratives and a GitHub Action. DevRadar tracks container image vulnerabilities over time from SBOMs. DevProof packages files into verifiable OCI artifacts. DevBox puts every pull request waiting on you, across all your repos, in one local queue.">
     <meta name="twitter:image" content="https://thingz.io/img/logo-small.svg">
     <link rel="icon" href="img/logo-small.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
@@ -28,7 +28,7 @@
         "name": "Thingz",
         "url": "https://thingz.io",
         "logo": "https://thingz.io/img/logo-small.svg",
-        "description": "Open source intelligence for teams that ship on trust. DevPulse tracks project health. DevTrace scores contributor trust. DevRadar monitors container vulnerabilities. DevProof makes artifacts verifiable.",
+        "description": "Open source intelligence for teams that ship on trust. DevPulse tracks project health. DevTrace scores contributor trust. DevRadar monitors container vulnerabilities. DevProof makes artifacts verifiable. DevBox triages the pull requests waiting on you.",
         "sameAs": "https://github.com/thingzio"
     }
     </script>
@@ -77,6 +77,17 @@
         "operatingSystem": "Linux, macOS",
         "license": "https://www.apache.org/licenses/LICENSE-2.0",
         "codeRepository": "https://github.com/thingzio/devproof"
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "DevBox",
+        "url": "https://github.com/thingzio/devbox",
+        "applicationCategory": "DeveloperApplication",
+        "description": "One local, read-only pull request queue for every repository you maintain, across all your GitHub accounts. Works out which open pull requests are waiting on you and why: fork PRs awaiting test approval, re-reviews where the diff actually changed, approved PRs blocked from merging, stale change requests, and bot PRs. Single binary.",
+        "operatingSystem": "macOS, Linux, Windows",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "codeRepository": "https://github.com/thingzio/devbox"
     }]
     </script>
 </head>
@@ -87,7 +98,7 @@
     </header>
 
     <section class="platform-intro">
-        <p class="platform-intro-lede">Thingz is a collection of open source projects that help maintainers measure project health, contributor trust, and container security &mdash; and prove the provenance of what they ship.</p>
+        <p class="platform-intro-lede">Thingz is a collection of open source projects that help maintainers triage the pull requests waiting on them, measure project health, contributor trust, and container security &mdash; and prove the provenance of what they ship.</p>
     </section>
 
     <main class="products">
@@ -203,11 +214,38 @@
                 </div>
             </article>
 
+            <article class="product-card">
+                <a href="https://github.com/thingzio/devbox" class="product-link">
+                    <div class="product-header">
+                        <img src="img/devbox.svg" alt="" class="product-icon">
+                        <h2 class="product-name">DevBox</h2>
+                    </div>
+                    <div class="product-badges">
+                        <span class="product-badge">Maintainer</span>
+                    </div>
+                    <p class="product-desc">One review queue for every repository you maintain, across all your GitHub accounts. Instead of context switching between repos and notifications that only say <em>something</em> happened, DevBox works out which pull requests are waiting on you and why &mdash; and ranks them in one live, local queue that only reads from GitHub.</p>
+                    <ul class="product-capabilities" aria-label="DevBox capabilities">
+                        <li class="capability-chip">Multi-Repo</li>
+                        <li class="capability-chip">Multi-Account</li>
+                        <li class="capability-chip">Explains Itself</li>
+                        <li class="capability-chip">Local &amp; Read-Only</li>
+                    </ul>
+                </a>
+                <div class="product-meta">
+                    <div class="product-meta-source">
+                        <span class="product-license">Apache 2.0</span>
+                        <a href="https://github.com/thingzio/devbox" class="product-repo" aria-label="DevBox source on GitHub" title="DevBox source on GitHub">
+                            <img src="img/github.svg" alt="" class="product-repo-icon">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
         </div>
     </main>
 
     <section class="platform-outro">
-        <p>All four projects are open source under the Apache License 2.0 and built to run yourself. DevPulse, DevTrace, and DevRadar are <strong>reference implementations</strong> you can self-host; DevProof is a CLI and Go SDK. A hosted DevPulse instance remains available on a best-effort basis, with no SLA.</p>
+        <p>All five projects are open source under the Apache License 2.0 and built to run yourself. DevPulse, DevTrace, and DevRadar are <strong>reference implementations</strong> you can self-host; DevProof is a CLI and Go SDK; DevBox is a single binary that runs on your machine. A hosted DevPulse instance remains available on a best-effort basis, with no SLA.</p>
     </section>
 
     <footer>
